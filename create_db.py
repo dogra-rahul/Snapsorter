@@ -5,7 +5,7 @@ import matplotlib.pyplot as plt
 from deepface import DeepFace
 from retinaface import RetinaFace
 import numpy as np
-path_ = "/Users/umang/Desktop"
+path_ = "/Users/dogra/Desktop"
 subfolders = [ f.path for f in os.scandir(path_) if f.is_dir() ]
 models = [
   "VGG-Face", 
